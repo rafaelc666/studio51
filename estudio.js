@@ -4,38 +4,38 @@
 /* cenário: recortes da foto real do hangar (img/) com tratamento distinto */
 const CENARIO_BASE = "img/hangar.jpg";
 const CENARIOS = {
-  bbs:        { img: "img/setores/bluebookstudio.webp", filtro: "saturate(1.05) contrast(1.06)", pos: "center 40%" },
-  mcs:          { img: "img/setores/mcs.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 55%" },
+  bbs:        { depth: "img/setores/bluebookstudio.depth.webp", img: "img/setores/bluebookstudio.webp", filtro: "saturate(1.05) contrast(1.06)", pos: "center 40%" },
+  mcs:          { depth: "img/setores/mcs.depth.webp", img: "img/setores/mcs.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 55%" },
   terabrain:    { img: "img/setores/terabrain.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 30%",
                   video: "img/setores/tb_brain.mp4", videoMonitor: "img/setores/tb_chip.mp4" },
-  confidencial: { img: "img/setores/confidencial.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
-  freedark:   { img: "img/setores/freedarkstudio.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
-  maestro:      { img: "img/setores/maestro.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 60%" },
-  dna:          { img: "img/setores/dna.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 30%" },
-  laboratorio:  { img: "img/setores/laboratorio.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 40%" },
+  confidencial: { depth: "img/setores/confidencial.depth.webp", img: "img/setores/confidencial.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
+  freedark:   { depth: "img/setores/freedarkstudio.depth.webp", img: "img/setores/freedarkstudio.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
+  maestro:      { depth: "img/setores/maestro.depth.webp", img: "img/setores/maestro.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 60%" },
+  dna:          { depth: "img/setores/dna.depth.webp", img: "img/setores/dna.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 30%" },
+  laboratorio:  { depth: "img/setores/laboratorio.depth.webp", img: "img/setores/laboratorio.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 40%" },
   /* studios com arte própria (capa = apresentação da tela) */
-  social:     { img: "img/setores/social-media.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 42%" },
-  "007":      { img: "img/setores/007.webp",          filtro: "saturate(1.1) contrast(1.06)", pos: "center 38%" },
-  "009":      { img: "img/setores/009.webp",      filtro: "saturate(1.06) contrast(1.04)", pos: "center 55%" },
-  cia:        { img: "img/setores/cia.webp",       filtro: "saturate(1.06) contrast(1.04)", pos: "center 35%" },
-  route66:    { img: "img/setores/route66.webp",   filtro: "saturate(1.06) contrast(1.04)", pos: "center 50%" },
-  lr:         { img: "img/setores/lr.webp",        filtro: "saturate(1.06) contrast(1.04)", pos: "center 60%" },
-  ycut:       { img: "img/setores/ycut.webp",      filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
-  abc:        { img: "img/setores/abc.webp",       filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
-  studio10:   { img: "img/setores/studio10.webp",  filtro: "saturate(1.06) contrast(1.04)", pos: "center 30%" },
-  studio34:   { img: "img/setores/studio34.webp",  filtro: "saturate(1.06) contrast(1.04)", pos: "center 65%" },
-  carousel99:   { img: "img/setores/carousel99.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 55%" },
-  bigt:         { img: "img/setores/bigt.webp",      filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
-  studio369:  { img: "img/setores/studio369.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 40%" },
-  royalmint:  { img: "img/setores/royalmint.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 50%" },
-  byok:       { img: "img/setores/byok.webp",      filtro: "saturate(1.06) contrast(1.04)", pos: "center 35%" },
-  studiodb:   { img: "img/setores/studiodb.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 50%" },
+  social:     { depth: "img/setores/social-media.depth.webp", img: "img/setores/social-media.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 42%" },
+  "007":      { depth: "img/setores/007.depth.webp", img: "img/setores/007.webp",          filtro: "saturate(1.1) contrast(1.06)", pos: "center 38%" },
+  "009":      { depth: "img/setores/009.depth.webp", img: "img/setores/009.webp",      filtro: "saturate(1.06) contrast(1.04)", pos: "center 55%" },
+  cia:        { depth: "img/setores/cia.depth.webp", img: "img/setores/cia.webp",       filtro: "saturate(1.06) contrast(1.04)", pos: "center 35%" },
+  route66:    { depth: "img/setores/route66.depth.webp", img: "img/setores/route66.webp",   filtro: "saturate(1.06) contrast(1.04)", pos: "center 50%" },
+  lr:         { depth: "img/setores/lr.depth.webp", img: "img/setores/lr.webp",        filtro: "saturate(1.06) contrast(1.04)", pos: "center 60%" },
+  ycut:       { depth: "img/setores/ycut.depth.webp", img: "img/setores/ycut.webp",      filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
+  abc:        { depth: "img/setores/abc.depth.webp", img: "img/setores/abc.webp",       filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
+  studio10:   { depth: "img/setores/studio10.depth.webp", img: "img/setores/studio10.webp",  filtro: "saturate(1.06) contrast(1.04)", pos: "center 30%" },
+  studio34:   { depth: "img/setores/studio34.depth.webp", img: "img/setores/studio34.webp",  filtro: "saturate(1.06) contrast(1.04)", pos: "center 65%" },
+  carousel99:   { depth: "img/setores/carousel99.depth.webp", img: "img/setores/carousel99.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 55%" },
+  bigt:         { depth: "img/setores/bigt.depth.webp", img: "img/setores/bigt.webp",      filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
+  studio369:  { depth: "img/setores/studio369.depth.webp", img: "img/setores/studio369.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 40%" },
+  royalmint:  { depth: "img/setores/royalmint.depth.webp", img: "img/setores/royalmint.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 50%" },
+  byok:       { depth: "img/setores/byok.depth.webp", img: "img/setores/byok.webp",      filtro: "saturate(1.06) contrast(1.04)", pos: "center 35%" },
+  studiodb:   { depth: "img/setores/studiodb.depth.webp", img: "img/setores/studiodb.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 50%" },
   /* placeholders — trocar img pelo arquivo da arte (img/setores/NOME.webp) quando ficar pronta */
-  mega:         { img: "img/setores/mega.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 40%" },
-  radio:        { img: "img/setores/radio.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 35%" },
-  montagem:     { img: "img/setores/montagem.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 60%" },
-  directors:    { img: "img/setores/directors.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
-  ajustes:      { img: "img/setores/ajustes.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 50%" },
+  mega:         { depth: "img/setores/mega.depth.webp", img: "img/setores/mega.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 40%" },
+  radio:        { depth: "img/setores/radio.depth.webp", img: "img/setores/radio.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 35%" },
+  montagem:     { depth: "img/setores/montagem.depth.webp", img: "img/setores/montagem.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 60%" },
+  directors:    { depth: "img/setores/directors.depth.webp", img: "img/setores/directors.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 45%" },
+  ajustes:      { depth: "img/setores/ajustes.depth.webp", img: "img/setores/ajustes.webp", filtro: "saturate(1.06) contrast(1.04)", pos: "center 50%" },
 };
 
 const ESTUDIOS = {
@@ -532,6 +532,7 @@ function render_estudio(id) {
   foto.style.backgroundImage = `url('${c.img}')`;
   foto.style.filter = c.filtro;
   foto.style.backgroundPosition = c.pos;
+  if (window.Estudio3D) { c.depth ? Estudio3D.montar(foto, c) : Estudio3D.desmontar(); }
 
   /* vídeo de cenário (só onde existe ANIMA + ativo): o palco vira o filme;
      se o navegador recusar autoplay, a foto estática continua de pé */

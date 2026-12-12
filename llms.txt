@@ -1,0 +1,16 @@
+# BlueBookStudio — Projeto Studio 51
+
+> Estúdio de produção com IA (pt-BR). Histórias reais com tecnologia do futuro — portfólio, dossiê de produção e estúdio de criação. O Projeto Studio 51 é o canal onde a operação se revela.
+
+## O que é
+
+BlueBookStudio é um estúdio de produção audiovisual com IA: treze pavilhões, faculdade de agentes, Character DNA e produção de histórias. O site é estático (HTML/CSS/JS, sem build) e apresenta:
+- o portfólio do estúdio;
+- o dossiê de produção (pavilhões, setores, veículos e parceiros);
+- o estúdio de criação.
+
+## Páginas
+
+- https://rafaelc666.github.io/studio51/ — home
+- https://rafaelc666.github.io/studio51/dossie.html — dossiê de produção
+- https://rafaelc666.github.io/studio51/estudio.html — estúdio de criação

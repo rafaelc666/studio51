@@ -1,0 +1,44 @@
+{
+  "name": "BlueBookStudio — Projeto Studio 51",
+  "description": "Estúdio de produção com IA: histórias reais com tecnologia do futuro. Portfólio, dossiê de produção (pavilhões, setores, veículos) e estúdio de criação; o Projeto Studio 51 é o canal onde a operação se revela. Este endpoint descreve o estúdio para agentes de IA; contato estruturado pelo endpoint A2A da GAMA.",
+  "url": "https://rafaelc666.github.io/studio51/",
+  "preferredTransport": "JSONRPC",
+  "protocolVersion": "0.3.0",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {
+      "url": "https://gama.facil10.com.br/api/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "0.3.0"
+    }
+  ],
+  "provider": {
+    "organization": "BlueBookStudio",
+    "name": "BlueBookStudio — Projeto Studio 51",
+    "url": "https://rafaelc666.github.io/studio51/"
+  },
+  "documentationUrl": "https://rafaelc666.github.io/studio51/",
+  "capabilities": { "streaming": false, "pushNotifications": false },
+  "defaultInputModes": ["application/json"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    {
+      "id": "producao-com-ia",
+      "name": "Produção audiovisual com IA",
+      "description": "Produção de histórias reais com tecnologia do futuro: roteiro, mídia e pós com ferramentas de IA.",
+      "tags": ["producao", "ia", "audiovisual"]
+    },
+    {
+      "id": "dossie-studio51",
+      "name": "Dossiê do Projeto Studio 51",
+      "description": "Documentação do universo do estúdio: treze pavilhões, setores, veículos e parceiros.",
+      "tags": ["dossie", "studio51", "universo"]
+    },
+    {
+      "id": "estudio-criacao",
+      "name": "Estúdio de criação",
+      "description": "Espaço de criação do estúdio para projetos e experimentos.",
+      "tags": ["estudio", "criacao"]
+    }
+  ]
+}

@@ -11,6 +11,6 @@ BlueBookStudio é um estúdio de produção audiovisual com IA: treze pavilhões
 
 ## Páginas
 
-- https://rafaelc666.github.io/studio51/ — home
-- https://rafaelc666.github.io/studio51/dossie.html — dossiê de produção
-- https://rafaelc666.github.io/studio51/estudio.html — estúdio de criação
+- https://projetostudio51.cosmometria.com.br/ — home
+- https://projetostudio51.cosmometria.com.br/dossie.html — dossiê de produção
+- https://projetostudio51.cosmometria.com.br/estudio.html — estúdio de criação

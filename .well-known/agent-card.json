@@ -1,7 +1,7 @@
 {
   "name": "BlueBookStudio — Projeto Studio 51",
   "description": "Estúdio de produção com IA: histórias reais com tecnologia do futuro. Portfólio, dossiê de produção (pavilhões, setores, veículos) e estúdio de criação; o Projeto Studio 51 é o canal onde a operação se revela. Este endpoint descreve o estúdio para agentes de IA; contato estruturado pelo endpoint A2A da GAMA.",
-  "url": "https://rafaelc666.github.io/studio51/",
+  "url": "https://projetostudio51.cosmometria.com.br/",
   "preferredTransport": "JSONRPC",
   "protocolVersion": "0.3.0",
   "version": "1.0.0",
@@ -15,9 +15,9 @@
   "provider": {
     "organization": "BlueBookStudio",
     "name": "BlueBookStudio — Projeto Studio 51",
-    "url": "https://rafaelc666.github.io/studio51/"
+    "url": "https://projetostudio51.cosmometria.com.br/"
   },
-  "documentationUrl": "https://rafaelc666.github.io/studio51/",
+  "documentationUrl": "https://projetostudio51.cosmometria.com.br/",
   "capabilities": { "streaming": false, "pushNotifications": false },
   "defaultInputModes": ["application/json"],
   "defaultOutputModes": ["application/json"],
